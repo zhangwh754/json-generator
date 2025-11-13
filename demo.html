@@ -32,11 +32,12 @@
           </div>
 
           <div class="editor-controls d-flex flex-wrap gap-2">
-            <button class="btn btn-outline-primary btn-sm control-btn" id="addObjectBtn" title="添加对象">
+            <button class="btn btn-outline-primary btn-sm control-btn" id="addObjectBtn" data-type="object"
+              title="添加对象">
               <i class="bi bi-braces"></i>
               <span>对象 { }</span>
             </button>
-            <button class="btn btn-outline-warning btn-sm control-btn" id="addArrayBtn" title="添加数组">
+            <button class="btn btn-outline-warning btn-sm control-btn" id="addArrayBtn" data-type="array" title="添加数组">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M6 2H4v12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
                   stroke-linejoin="round" />
@@ -45,19 +46,21 @@
               </svg>
               <span>数组 [ ]</span>
             </button>
-            <button class="btn btn-outline-success btn-sm control-btn" id="addStringBtn" title="添加字符串">
+            <button class="btn btn-outline-success btn-sm control-btn" id="addStringBtn" data-type="string"
+              title="添加字符串">
               <i class="bi bi-quote"></i>
               <span>字符串 "abc"</span>
             </button>
-            <button class="btn btn-outline-danger btn-sm control-btn" id="addNumberBtn" title="添加数字">
+            <button class="btn btn-outline-danger btn-sm control-btn" id="addNumberBtn" data-type="number" title="添加数字">
               <i class="bi bi-123"></i>
               <span>数字 123</span>
             </button>
-            <button class="btn btn-outline-info btn-sm control-btn" id="addBoolBtn" title="添加布尔值">
+            <button class="btn btn-outline-info btn-sm control-btn" id="addBoolBtn" data-type="boolean" title="添加布尔值">
               <i class="bi bi-toggle-on"></i>
               <span>布尔 true/false</span>
             </button>
-            <button class="btn btn-outline-secondary btn-sm control-btn" id="addNullBtn" title="添加 null">
+            <button class="btn btn-outline-secondary btn-sm control-btn" id="addNullBtn" data-type="null"
+              title="添加 null">
               <i class="bi bi-circle"></i>
               <span>null</span>
             </button>
@@ -91,6 +94,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
     crossorigin="anonymous"></script>
+  <script src="./toast.js"></script>
   <script src="./script.js"></script>
 </body>
 
